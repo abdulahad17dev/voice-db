@@ -18414,6 +18414,15 @@
       "model": "Nissan",
       "registered_at": "2026-11-30T20:22:53.940765+05:00",
       "user": "Car machine God (@dzhanguz) [8732386289]"
+    },
+    {
+      "hash": "8efb321e7ad4d1b9ffe75fefac881fda0b2f273a5ffd9940e9a6bbd1d1918275",
+      "vin": "LSJWM6392TZ662382",
+      "phone": "2663637733737373",
+      "client": "",
+      "model": "Roewe",
+      "registered_at": "2026-11-30T20:32:57.160733+05:00",
+      "user": "Behruz (@nasrullayev_v) [7659670570]"
     }
   ]
 }
