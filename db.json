@@ -18686,6 +18686,15 @@
       "model": "Nissan",
       "registered_at": "2026-12-02T16:43:20.494724+05:00",
       "user": "Car machine God (@dzhanguz) [8732386289]"
+    },
+    {
+      "hash": "775b5a92a40c3eeea2a6052cdce815b178519e79084cd86f3150acf122988b69",
+      "vin": "LFZ63AV54RD009308",
+      "phone": "928852222",
+      "client": "",
+      "model": "Leapmotor",
+      "registered_at": "2026-12-02T16:57:26.491353+05:00",
+      "user": "Фирдавс (@Fedukonelove2) [366108462]"
     }
   ]
 }
