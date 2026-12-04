@@ -18767,6 +18767,15 @@
       "model": "Nissan",
       "registered_at": "2026-12-04T09:20:47.035340+05:00",
       "user": "$ (@Qualcommdevs) [33823968]"
+    },
+    {
+      "hash": "4b25dd20798a4ab13de3a1aed9e0966bdd2fd775dfc758f10d9746205273d519",
+      "vin": "LFMKCFBF7T3067747",
+      "phone": "584253504764",
+      "client": "",
+      "model": "Rav4",
+      "registered_at": "2026-12-04T12:09:41.892522+05:00",
+      "user": "Car machine God (@dzhanguz) [8732386289]"
     }
   ]
 }
