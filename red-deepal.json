@@ -5244,6 +5244,23 @@
       "user_id": 1786595203,
       "user_name": "Мухаммадазиз ͏",
       "username": "@yoqubjonow"
+    },
+    {
+      "issued_at": "2026-12-25T10:10:55.401399+05:00",
+      "cert_id": "91a1b2ee32694fb3",
+      "tier": 5,
+      "tier_name": "RED5 full",
+      "expires": "perpetual",
+      "product": "Deepal S07",
+      "vin": "LS6C3E2S1SF034456",
+      "model": "S07",
+      "android_id": "af1c43e394d84fb1",
+      "fingerprint": "Deepal/andes/andes:13/TQ3A.230901.001.C2/1.1.8.66-20251231:user/release-keys",
+      "chat_id": -5338029128,
+      "chat_title": "Red Activation",
+      "user_id": 1786595203,
+      "user_name": "Мухаммадазиз ͏",
+      "username": "@yoqubjonow"
     }
   ]
 }
